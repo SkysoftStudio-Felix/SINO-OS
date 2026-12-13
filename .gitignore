@@ -5,3 +5,5 @@
 /Source Code/sino.img
 /Source Code/sino32-test.img
 *.log
+/02 GUI 版/data.img
+/03 命令行版/data.img
