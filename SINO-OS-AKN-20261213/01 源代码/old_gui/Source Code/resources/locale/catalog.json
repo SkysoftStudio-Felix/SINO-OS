@@ -1,0 +1,1242 @@
+[
+  {
+    "key": "VFS_ERROR_UNKNOWN_ERROR",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "Unknown error",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_PATH_TOO_LONG",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "Path too long",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_NAME_TOO_LONG_31_UTF_8_BYTES_MAXIMUM",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "Name too long (31 UTF-8 bytes maximum).",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_NOT_A_FOLDER",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "Not a folder.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_FILE_OR_FOLDER_NOT_FOUND",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "File or folder not found.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_THE_ROOT_FOLDER_CANNOT_BE_CHANGED",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "The root folder cannot be changed.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_READ_ONLY_LOCATION_CHOOSE_HOME_OR_DESKTOP",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "Read-only location. Choose Home or Desktop.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_NODE_LIMIT",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "The file table is full (128 entries).",
+    "parameters": [
+      "count"
+    ]
+  },
+  {
+    "key": "VFS_ERROR_AN_ITEM_WITH_THAT_NAME_ALREADY_EXISTS",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "An item with that name already exists.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_FILE_NOT_FOUND",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "File not found.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_THIS_ITEM_IS_A_FOLDER",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "This item is a folder.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_FILE_IS_TOO_LARGE",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "File is too large.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_FAT12_READ_FAILED",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "FAT12 read failed",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_A_FILE_CAN_CONTAIN_AT_MOST_64_KB",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "A file can contain at most 64 KB.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_NOT_ENOUGH_MEMORY",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "Not enough memory.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_THIS_ITEM_IS_PROTECTED_OR_READ_ONLY",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "This item is protected or read-only.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_IS_A_DIRECTORY_USE_RMDIR",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "is a directory; use rmdir",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_THE_CURRENT_FOLDER_CANNOT_BE_REMOVED",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "The current folder cannot be removed.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_THIS_FOLDER_IS_NOT_EMPTY_MOVE_ITS_FILES_FIRST",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "This folder is not empty. Move its files first.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_A_FOLDER_CANNOT_BE_MOVED_INTO_ITSELF_OR_ITS_DESCENDANTS",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "A folder cannot be moved into itself or its descendants.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_THE_DESTINATION_ALREADY_CONTAINS_THAT_NAME",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "The destination already contains that name.",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_NO_DATA_DISK_ATTACHED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "No data disk attached",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_VOLUME_IS_FULL",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data volume is full",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_DISK_WRITE_FAILED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data disk write failed",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_DISK_PAYLOAD_FAILED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data disk payload failed",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_DISK_COMMIT_FAILED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data disk commit failed",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_UNRECOGNIZED_DATA_DISK_WRITES_DISABLED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Unrecognized data disk; writes disabled",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_SNAPSHOT_RESTORE_FAILED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data snapshot restore failed",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_NO_VALID_DATA_SNAPSHOT_WRITES_DISABLED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "No valid data snapshot; writes disabled",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_VOLUME_HEADER_READ_FAILED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data volume header read failed",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_VOLUME_HEADER_WRITE_FAILED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data volume header write failed",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_VOLUME_HEADER_FLUSH_FAILED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data volume header flush failed",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_STATUS_CHOOSE_YOUR_SETTINGS_THEN_SELECT_APPLY",
+    "module": "SETTINGS",
+    "type": "STATUS",
+    "meaning": "Choose your settings, then select Apply.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_ERROR_SETTINGS_COULD_NOT_BE_SAVED_CHECK_THE_DATA_DISK",
+    "module": "SETTINGS",
+    "type": "ERROR",
+    "meaning": "Settings could not be saved. Check the data disk.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_STATUS_APPLIED_FOR_THIS_SESSION_NO_PERSISTENT_DISK",
+    "module": "SETTINGS",
+    "type": "STATUS",
+    "meaning": "Applied for this session; no persistent disk.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_STATUS_SETTINGS_SAVED_AND_WILL_SURVIVE_A_RESTART",
+    "module": "SETTINGS",
+    "type": "STATUS",
+    "meaning": "Settings saved and will survive a restart.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_STATUS_PREVIOUS_DISPLAY_SETTINGS_RESTORED",
+    "module": "SETTINGS",
+    "type": "STATUS",
+    "meaning": "Previous display settings restored.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_ERROR_THIS_RESOLUTION_AND_SCALE_COMBINATION_IS_UNAVAILABLE",
+    "module": "SETTINGS",
+    "type": "ERROR",
+    "meaning": "This resolution and scale combination is unavailable.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_STATUS_SELECT_APPLY_TO_RESTORE_THE_DEFAULT_SETTINGS",
+    "module": "SETTINGS",
+    "type": "STATUS",
+    "meaning": "Select Apply to restore the default settings.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SETTINGS",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Settings",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SYSTEM",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "System",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_DISPLAY",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Display",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_LANGUAGE",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Language",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_ABOUT",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "About",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SINO_OPERATING_SYSTEM",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "SINO operating system",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_VERSION_0_10_SINO32",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Version 0.10  /  SINO32",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_32_BIT_X86_CUSTOM_KERNEL_DRIVERS_AND_DESKTOP",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "32-bit x86; custom kernel, drivers and desktop.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_BOOT_SOURCE_INSTALLED_HARD_DISK",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Boot source: installed hard disk",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_BOOT_SOURCE_ISO_LIVE_SESSION",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Boot source: ISO / live session",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_HOME_FILES_PERSISTENT_DATA_VOLUME",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Home files: persistent data volume",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_HOME_FILES_TEMPORARY_MEMORY_ONLY",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Home files: temporary memory only",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_FREE_MEMORY_KB",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Free memory (KB)",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_DISPLAY_SETTINGS",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Display settings",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_LANGUAGE_SETTINGS",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Language settings",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SCREEN_RESOLUTION",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Screen resolution",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SCALE",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Scale",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_CONTRAST",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Contrast",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SCALE_CHANGES_TEXT_CONTROLS_AND_DESKTOP_SPACE",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Scale changes text, controls and desktop space.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_DISPLAY_LANGUAGE",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Display language",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_CHINESE_SIMPLIFIED",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Chinese (Simplified)",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_YOUR_FILENAMES_AND_DOCUMENT_CONTENTS_REMAIN_UNCHANGED",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Your filenames and document contents remain unchanged.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_CHINESE_INPUT_CTRL_SPACE_TOGGLES_PINYIN",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Chinese input: Ctrl+Space toggles Pinyin.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SPACE_SELECTS_1_7_CHOOSE_PAGE",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Space selects; 1-7 choose; [ ] page.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_CHARACTERS_AND_COMMON_PHRASES_NO_SENTENCE_PREDICTION",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Characters and common phrases; no sentence prediction.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_KERNEL_DESKTOP_CUSTOM_C_ASSEMBLY",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Kernel, desktop, installer: custom C / assembly.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_OPEN_SOURCE_QEMU_UNIFONT_AND_CLASSIC_FONTS",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Open source: QEMU, Unifont and classic fonts.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_PINYIN_CHARACTER_DATA_PINYIN_DATA_MIT",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Pinyin character data: pinyin-data (MIT).",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_BIOS_MBR_BOOT_NATIVE_SINO_DATA_FILESYSTEM",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "BIOS / MBR boot; native SINO data filesystem.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_USER_APPS_RUN_IN_USER_MODE_LEGACY_APPS_REMAIN_IN_KERNEL",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "User-space apps run in Ring 3; legacy built-in apps remain in the kernel.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SOURCE_AND_COMPONENT_LICENSES_ARE_INCLUDED",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Source and component licenses are included.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_KEEP_THESE_DISPLAY_SETTINGS_THEY_REVERT_AUTOMATICALLY",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Keep these display settings? They revert automatically.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SECONDS",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "seconds",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_REVERT",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Revert",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_KEEP_CHANGES",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Keep changes",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_DEFAULTS",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Defaults",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_APPLY",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Apply",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_DESKTOP",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Desktop",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_FILES",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Files",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_TEXTEDIT",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "TextEdit",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_TERMINAL",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Terminal",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_SETTINGS",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Settings",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_USER_APPLICATION",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "User-space application",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_SINO",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "SINO",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_FILE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "File",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_EDIT",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Edit",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_DISPLAY",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Display",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_WINDOW",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Window",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_TOOLS",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Tools",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_PLATINUM_DESKTOP_0_10",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Platinum Desktop / 0.10",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_HOME",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Home",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_STARTUP_DISK",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Startup Disk",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_APPLICATIONS",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Applications",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_TRASH",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Trash",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_EIGHT_WINDOWS_ARE_OPEN_CLOSE_ONE_FIRST",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Eight windows are open. Close one first.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_DOCUMENTS",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Documents",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_COMPUTER",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Computer",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_CLOSE_SOME_APPLICATIONS_TO_FREE_A_WINDOW",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Close some applications to free a window.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_UNTITLED",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Untitled",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_CANNOT_OPEN_SHORTCUT",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Cannot open shortcut",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_CANNOT_START_USER_APPLICATION",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Cannot start user-space application",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_TEXTEDIT_SUPPORTS_FILES_UP_TO_16_KB",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "TextEdit supports files up to 16 KB.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_SAVE_CHANGES_BEFORE_CLOSING",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Save changes before closing?",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_SAVE_AS_FULL_PATH",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Save As (full path)",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_NEW_FOLDER",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "New Folder",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_NEW_TEXT_FILE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "New Text File",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_UNTITLED_TXT",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Untitled.txt",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_OPEN_FULL_PATH",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Open (full path)",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_RENAME",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Rename",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_HOME_FILES_HAVE_BEEN_SAVED_TO_THE_DATA_DISK",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Home files have been saved to the data disk.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_MOVE_TO_FULL_PATH",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Move to (full path)",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_USE_UP_TO_31_ASCII_LETTERS_OR_10_CHINESE_CHARACTERS_NO_SLASHES",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Use up to 31 ASCII letters or 10 Chinese characters; no slashes.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_THE_PATH_IS_TOO_LONG_USE_A_SHORTER_NAME",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "The path is too long. Use a shorter name.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_A_FILE_OR_FOLDER_ALREADY_HAS_THAT_NAME",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "A file or folder already has that name.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_THIS_FILE_ALREADY_EXISTS_CHOOSE_ANOTHER_NAME",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "This file already exists. Choose another name.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_UP",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Up",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_NEW_TEXT",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "New Text",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_OPEN",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Open",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_NAME",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Name",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_SIZE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Size",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_FOLDER",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Folder",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_SAVE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Save",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_SAVE_AS",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Save As",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_EDITED",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Edited",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_UTF_8_TEXT_CTRL_SPACE_PINYIN",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "UTF-8 text / Ctrl+Space: Pinyin",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_LN",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Ln",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_COL",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Col",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_UNSAVED_DOCUMENT",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Unsaved document",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_THIS_DOCUMENT_HAS_REACHED_THE_16_KB_LIMIT",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "This document has reached the 16 KB limit.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_THE_COPIED_FILE_NO_LONGER_EXISTS",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "The copied file no longer exists.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_THE_DESTINATION_PATH_IS_TOO_LONG",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "The destination path is too long.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_SINO_SH_CTRL_L_CLEAR_PAGE_UP_SCROLL",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "SINO SH / Ctrl+L clear / Page Up scroll",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_NEW_WINDOW_DOCUMENT_CTRL_N",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "New window / document  Ctrl+N",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_OPEN_CTRL_O",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Open...  Ctrl+O",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_SAVE_CTRL_S",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Save  Ctrl+S",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_SAVE_AS_ALTERNATE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Save As...",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_MOVE_TO",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Move to...",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_MOVE_TO_TRASH_DELETE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Move to Trash / Delete",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_CLOSE_WINDOW_CTRL_W",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Close window  Ctrl+W",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_SELECT_ALL_CTRL_A",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Select all  Ctrl+A",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_COPY_CTRL_C",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Copy  Ctrl+C",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_CUT_CTRL_X",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Cut  Ctrl+X",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_PASTE_CTRL_V",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Paste  Ctrl+V",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_HOME_ALTERNATE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Home",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_REFRESH_DESKTOP",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Refresh desktop",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_SAVE_HOME_TO_DISK",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Save home to disk",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_DESKTOP_HELP",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Desktop help",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_NO_OPEN_WINDOWS",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "No open windows",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_PINYIN",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Pinyin",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_CANCEL",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Cancel",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_OK",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "OK",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_DISCARDING_LOSES_YOUR_UNSAVED_CHANGES",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Discarding loses your unsaved changes.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_DISCARD",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Discard",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_CHOOSE_A_WRITABLE_DESTINATION_FOLDER",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Choose a writable destination folder.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_A_FOLDER_CANNOT_BE_MOVED_INTO_ITSELF",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "A folder cannot be moved into itself.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_THE_DESTINATION_CONTAINS_AN_ITEM_WITH_THAT_NAME",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "The destination contains an item with that name.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_RENAME_ALTERNATE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Rename...",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_COPY_CTRL_C_ALTERNATE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Copy   Ctrl+C",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_CUT_CTRL_X_ALTERNATE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Cut   Ctrl+X",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_PASTE_CTRL_V_ALTERNATE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Paste   Ctrl+V",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_PROPERTIES",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Properties",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_NEW_FOLDER_ALTERNATE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "New Folder...",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_NEW_TEXT_FILE_ALTERNATE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "New Text File...",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_REFRESH",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Refresh",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_FOLDER_ALTERNATE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "  Folder",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_FILE_ALTERNATE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "  File",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_BYTES",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": " bytes",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_RELEASE_TO_MOVE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Release to move",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_CANNOT_DROP_HERE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Cannot drop here",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_PINYIN_SPACE_SELECTS_PAGE",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Pinyin: Space selects; [ ] page",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_CONTINUE_PINYIN_OR_ENTER_FOR_THE_TYPED_LETTERS",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Continue Pinyin, or Enter for the typed letters",
+    "parameters": []
+  },
+  {
+    "key": "GUI_TEMPLATE_FILE_PROPERTIES",
+    "module": "GUI",
+    "type": "TEMPLATE",
+    "meaning": "File properties",
+    "parameters": [
+      "name",
+      "count"
+    ]
+  },
+  {
+    "key": "GUI_TEMPLATE_FOLDER_PROPERTIES",
+    "module": "GUI",
+    "type": "TEMPLATE",
+    "meaning": "Folder properties",
+    "parameters": [
+      "name",
+      "count"
+    ]
+  },
+  {
+    "key": "GUI_STATUS_FILES_LAUNCH_FAILED",
+    "module": "GUI",
+    "type": "STATUS",
+    "meaning": "Cannot start Files; check /boot/files.snx or close applications.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_STATUS_DROP_HOME_REQUIRED",
+    "module": "GUI",
+    "type": "STATUS",
+    "meaning": "Choose a writable home directory.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_STATUS_DROP_PROTECTED_SOURCE",
+    "module": "GUI",
+    "type": "STATUS",
+    "meaning": "Protected source.",
+    "parameters": []
+  },
+  {
+    "key": "GUI_LABEL_CANNOT_START_SHELL",
+    "module": "GUI",
+    "type": "LABEL",
+    "meaning": "Cannot start SINO Shell",
+    "parameters": []
+  }
+]

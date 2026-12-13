@@ -1,0 +1,191 @@
+﻿变化	相对 old_gui 根目录的路径	来源
+修改	AGENTS.md	本地版本
+修改	README.md	本地版本
+修改	Source Code/build-image32.js	本地版本
+修改	Source Code/build32.ps1	本地版本
+新增	Source Code/disk32/HOSTS.CFG	本地版本
+新增	Source Code/disk32/NET.CFG	本地版本
+新增	Source Code/disk32/TLSROOTS.BIN	本地版本
+新增	Source Code/docs/fat32-copy.md	本地版本
+修改	Source Code/docs/file-objects.md	本地版本
+修改	Source Code/docs/network.md	本地版本
+修改	Source Code/docs/os-interface.md	本地版本
+新增	Source Code/docs/system-apps.md	本地版本
+修改	Source Code/docs/test-catalog.md	本地版本
+修改	Source Code/release/launch.ps1	本地版本
+修改	Source Code/resources/locale/zh-CN.json	本地版本
+修改	Source Code/src32/api.h	本地版本
+新增	Source Code/src32/audio.c	本地版本
+新增	Source Code/src32/audio.h	本地版本
+新增	Source Code/src32/block_ro.c	本地版本
+新增	Source Code/src32/block_ro.h	本地版本
+新增	Source Code/src32/dhcp.c	本地版本
+新增	Source Code/src32/dhcp.h	本地版本
+修改	Source Code/src32/disk.c	本地版本
+修改	Source Code/src32/disk.h	本地版本
+新增	Source Code/src32/e1000.c	本地版本
+新增	Source Code/src32/e1000.h	本地版本
+新增	Source Code/src32/ehci.c	本地版本
+新增	Source Code/src32/ehci.h	本地版本
+修改	Source Code/src32/filesys.c	本地版本
+修改	Source Code/src32/graphics.c	本地版本
+修改	Source Code/src32/graphics.h	本地版本
+修改	Source Code/src32/gui.c	本地版本
+修改	Source Code/src32/gui.h	本地版本
+修改	Source Code/src32/kernel.c	本地版本
+修改	Source Code/src32/kernel.h	本地版本
+修改	Source Code/src32/loader.asm	本地版本
+修改	Source Code/src32/locale_data.inc	本地版本
+修改	Source Code/src32/mm/page.c	本地版本
+修改	Source Code/src32/mm/paging.c	本地版本
+修改	Source Code/src32/mm/paging.h	本地版本
+修改	Source Code/src32/net.c	本地版本
+修改	Source Code/src32/net.h	本地版本
+新增	Source Code/src32/pixel_update.h	本地版本
+修改	Source Code/src32/process.c	本地版本
+修改	Source Code/src32/process.h	本地版本
+修改	Source Code/src32/settings.c	本地版本
+修改	Source Code/src32/shell_bridge.c	本地版本
+修改	Source Code/src32/storage.c	本地版本
+修改	Source Code/src32/terminal.c	本地版本
+新增	Source Code/src32/usb.c	本地版本
+新增	Source Code/src32/usb.h	本地版本
+修改	Source Code/src32/vfs.c	本地版本
+修改	Source Code/src32/vfs.h	本地版本
+修改	Source Code/tests/TESTING.md	本地版本
+修改	Source Code/tests/guest/file_tests.c	本地版本
+修改	Source Code/tests/guest/policy_tests.c	本地版本
+修改	Source Code/tests/host/test-files.js	本地版本
+新增	Source Code/tests/host/test-media.js	本地版本
+新增	Source Code/tests/host/test-minigl.c	本地版本
+新增	Source Code/tests/host/test-netapps.js	本地版本
+新增	Source Code/tests/host/test-pixels.c	本地版本
+新增	Source Code/tests/host/test-system-apps.js	本地版本
+新增	Source Code/tests/host/tls-fixture.py	本地版本
+新增	Source Code/third_party/bearssl/LICENSE.txt	第三方 BearSSL
+新增	Source Code/third_party/bearssl/SOURCE.md	第三方 BearSSL
+新增	Source Code/third_party/bearssl/inc/bearssl.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/inc/bearssl_aead.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/inc/bearssl_block.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/inc/bearssl_ec.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/inc/bearssl_hash.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/inc/bearssl_hmac.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/inc/bearssl_kdf.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/inc/bearssl_pem.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/inc/bearssl_prf.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/inc/bearssl_rand.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/inc/bearssl_rsa.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/inc/bearssl_ssl.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/inc/bearssl_x509.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/codec/ccopy.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/codec/dec16be.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/codec/dec16le.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/codec/dec32be.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/codec/dec32le.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/codec/dec64be.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/codec/dec64le.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/codec/enc16be.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/codec/enc16le.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/codec/enc32be.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/codec/enc32le.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/codec/enc64be.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/codec/enc64le.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/config.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ec/ec_all_m31.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ec/ec_c25519_m31.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ec/ec_curve25519.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ec/ec_p256_m31.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ec/ec_prime_i31.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ec/ec_secp256r1.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ec/ec_secp384r1.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ec/ec_secp521r1.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ec/ecdsa_atr.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ec/ecdsa_i31_bits.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ec/ecdsa_i31_vrfy_asn1.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ec/ecdsa_i31_vrfy_raw.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/hash/dig_oid.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/hash/dig_size.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/hash/ghash_ctmul.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/hash/multihash.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/hash/sha2big.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/hash/sha2small.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/inner.h	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_add.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_bitlen.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_decmod.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_decode.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_decred.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_encode.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_fmont.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_iszero.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_moddiv.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_modpow.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_modpow2.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_montmul.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_mulacc.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_muladd.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_ninv31.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_reduce.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_rshift.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_sub.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i31_tmont.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/int/i32_div32.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/mac/hmac.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/rand/hmac_drbg.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/rand/sysrng.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/rsa/rsa_i31_pkcs1_vrfy.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/rsa/rsa_i31_pub.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/rsa/rsa_pkcs1_sig_unpad.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ssl/prf.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ssl/prf_sha256.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ssl/ssl_client.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ssl/ssl_engine.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ssl/ssl_engine_default_aesgcm.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ssl/ssl_engine_default_chapol.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ssl/ssl_engine_default_ecdsa.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ssl/ssl_hashes.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ssl/ssl_hs_client.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ssl/ssl_io.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ssl/ssl_rec_chapol.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/ssl/ssl_rec_gcm.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/symcipher/aes_ct.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/symcipher/aes_ct_ctr.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/symcipher/aes_ct_enc.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/symcipher/chacha20_ct.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/symcipher/poly1305_ctmul.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/x509/x509_decoder.c	第三方 BearSSL
+新增	Source Code/third_party/bearssl/src/x509/x509_minimal.c	第三方 BearSSL
+新增	Source Code/tools/build-tls.js	本地版本
+新增	Source Code/tools/build-uefi.js	本地版本
+修改	Source Code/tools/build-user.js	本地版本
+修改	Source Code/tools/dev-run.js	本地版本
+新增	Source Code/tools/exchange-disk.js	本地版本
+新增	Source Code/tools/lan-pair.js	本地版本
+新增	Source Code/tools/uefi/enter.asm	本地版本
+新增	Source Code/tools/uefi/start.c	本地版本
+修改	Source Code/tools/vm-test.js	本地版本
+新增	Source Code/user/browser.c	本地版本
+新增	Source Code/user/chat.c	本地版本
+新增	Source Code/user/dodge.c	本地版本
+新增	Source Code/user/exchange.h	本地版本
+新增	Source Code/user/fatmanage.h	本地版本
+新增	Source Code/user/fatname.h	本地版本
+新增	Source Code/user/fatview.c	本地版本
+修改	Source Code/user/files.c	本地版本
+新增	Source Code/user/glcube.c	本地版本
+修改	Source Code/user/gsh.c	本地版本
+新增	Source Code/user/ipv4.h	本地版本
+新增	Source Code/user/lan.h	本地版本
+新增	Source Code/user/minigl.c	本地版本
+新增	Source Code/user/minigl.h	本地版本
+修改	Source Code/user/netlib.c	本地版本
+修改	Source Code/user/netlib.h	本地版本
+新增	Source Code/user/netui.h	本地版本
+修改	Source Code/user/runtime.c	本地版本
+修改	Source Code/user/sdk.h	本地版本
+新增	Source Code/user/share.c	本地版本
+修改	Source Code/user/shell_commands.h	本地版本
+修改	Source Code/user/socket.h	本地版本
+新增	Source Code/user/sound.c	本地版本
+新增	Source Code/user/tasks.c	本地版本
+新增	Source Code/user/tls.c	本地版本

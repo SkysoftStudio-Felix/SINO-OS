@@ -1,0 +1,250 @@
+{
+  "heap": [
+    {"id": "memory.heap.st", "name": "SDK size classes, aligned slots and zeroed reuse"},
+    {"id": "memory.heap.mt", "name": "Four threads allocate and free overlapping sets of live objects"},
+    {"id": "memory.heap.large", "name": "Direct mapping lifetime is independent of small slabs"},
+    {"id": "memory.heap.realloc", "name": "Resize in place, move payload and preserve it on quota failure"},
+    {"id": "memory.heap.exhaust", "name": "Region exhaustion evicts cache and allows a bounded retry"},
+    {"id": "memory.heap.recycle", "name": "Hot reuse, cold reclassification and oldest-cache eviction"},
+    {"id": "memory.heap.purge", "name": "Kernel discards a cold slab and SDK rebuilds it after pressure"}
+  ],
+  "e1": [
+  {
+    "id": "memory.e1.range",
+    "name": "Prefix, interior and suffix protection"
+  },
+  {
+    "id": "memory.e1.legacy",
+    "name": "Original allocation base required"
+  },
+  {
+    "id": "memory.e1.identity",
+    "name": "Independent allocation IDs"
+  },
+  {
+    "id": "memory.e1.budget",
+    "name": "512-fragment quota, protection rollback, reuse and full coalescing"
+  },
+  {
+    "id": "memory.e1.oom",
+    "name": "Second boundary allocation rollback"
+  },
+  {
+    "id": "memory.e1.purge",
+    "name": "Coalescing preserves resident contents and restores purgeable eligibility"
+  }
+],
+  "e2": [
+  {
+    "id": "memory.e2.shrink",
+    "name": "Tail shrink and middle hole with content"
+  },
+  {
+    "id": "memory.e2.cross",
+    "name": "Cross-permission success, atomic rejection and range unmap at the 512-fragment quota"
+  },
+  {
+    "id": "memory.e2.reuse",
+    "name": "Hole reuse and independent lifetime"
+  },
+  {
+    "id": "memory.e2.oom",
+    "name": "Hole allocation OOM rollback"
+  },
+  {
+    "id": "memory.e2.wait-hole",
+    "name": "Pending pipe read rejects an unmapped output and preserves input"
+  },
+  {
+    "id": "memory.e2.wait-remap",
+    "name": "Pending pipe read follows replacement mapping permissions"
+  }
+],
+  "mprotect": [
+  {
+    "id": "memory.mprotect.cold",
+    "name": "anonymous protection cold"
+  },
+  {
+    "id": "memory.mprotect.hot",
+    "name": "anonymous protection hot"
+  },
+  {
+    "id": "memory.mprotect.abi",
+    "name": "Anonymous protection ABI and restored write permission"
+  },
+  {
+    "id": "memory.mprotect.io",
+    "name": "anonymous protection io"
+  },
+  {
+    "id": "memory.mprotect.retry-read",
+    "name": "anonymous protection retry-read"
+  },
+  {
+    "id": "memory.mprotect.retry-write",
+    "name": "anonymous protection retry-write"
+  }
+],
+  "vma": [
+    {"id":"memory.vma.image-rollback","name":"image VMA allocation rollback and relaunch"},
+    {"id":"memory.vma.stack-rollback","name":"worker stack VMA allocation rollback and slot reuse"}
+  ],
+  "images": [
+    {
+      "id": "memory.images.4-gib-e820-pool-and-single-core-identity",
+      "name": "4 GiB single-core VM publishes only eligible E820 pages below 4 GiB",
+      "conditions": [
+        "4 GiB single-core VM identity",
+        "E820 reserved overlaps and MMIO holes stay out of the pool",
+        "direct map ends at 1 GiB and high RAM is available"
+      ]
+    },
+    {
+      "id": "memory.images.targeted-image-oom-rolls-back",
+      "name": "partial SNX image allocation failure restores all resources",
+      "conditions": [
+        "partial SNX image allocation failure restores all resources"
+      ]
+    },
+    {
+      "id": "memory.images.targeted-table-oom-rolls-back",
+      "name": "data page is reclaimed when its new page table allocation fails",
+      "conditions": [
+        "data page is reclaimed when its new page table allocation fails"
+      ]
+    },
+    {
+      "id": "memory.images.multi-pde-mappings-recover-after-injected-failure",
+      "name": "multi-PDE mapping succeeds after the failed launch is reclaimed",
+      "conditions": [
+        "multi-PDE mapping succeeds after the failed launch is reclaimed"
+      ]
+    },
+    {
+      "id": "memory.images.v2-clitest-preserves-argv-and-typed-completion",
+      "name": "v2 clitest preserves argv and typed completion",
+      "conditions": [
+        "v2 clitest preserves argv and typed completion"
+      ]
+    },
+    {
+      "id": "memory.images.v2-poltest-startup-guards-and-thread-stack-reuse",
+      "name": "v2 poltest startup guards and thread stack reuse",
+      "conditions": [
+        "v2 poltest startup guards and thread stack reuse",
+        "2 GiB E820 page publication, Shell memory total and first high allocation"
+      ]
+    },
+    {
+      "id": "memory.images.v2-startup-strings-and-high-argument-stack-protection",
+      "name": "v2 startup strings and high argument/stack protection",
+      "conditions": [
+        "v2 startup strings and high argument/stack protection",
+        "wide zeroed BSS crosses an image PDE boundary",
+        "v2 thread entry policy and relocated worker stack",
+        "13 MiB anonymous heap uses the high window and verifies every byte",
+        "large workload allocates real high pages and returns to baseline"
+      ]
+    }
+  ],
+  "reclaim": [
+    {
+      "id": "memory.reclaim.pool-and-reservation-boundaries",
+      "name": "published pool, exact watermarks and anonymous reservation rules"
+    },
+    {
+      "id": "memory.reclaim.bounded-priority-and-stop-at-low",
+      "name": "reclaim orders by score, resident pages and slot and stops at LOW"
+    },
+    {
+      "id": "memory.reclaim.first-touch-retries-after-release",
+      "name": "first touch resumes after real release and charges one anonymous page"
+    },
+    {
+      "id": "memory.reclaim.exhaustion-preserves-failure-contracts",
+      "name": "resource-directed recovery bounds faults, restarts safe preparation and cancels reservations"
+    },
+    {
+      "id": "memory.reclaim.process-group-lifetime",
+      "name": "managed group inheritance, deferred peer cleanup and PID generation isolation"
+    }
+  ],
+  "purgeable": [
+    {"id": "memory.purgeable.abi-and-lock-limits", "name": "purgeable ABI, reservation ownership and lock count edges"},
+    {"id": "memory.purgeable.low-discard-and-rebuild", "name": "LOW discards resident cache, preserves neighbors and supports rebuild"},
+    {"id": "memory.purgeable.critical-discard-before-kill", "name": "CRITICAL prefers cache by priority and can satisfy a deferred fault"},
+    {"id": "memory.purgeable.insufficient-cache-falls-back", "name": "insufficient discardable cache falls back to process reclaim on a later pass"},
+    {"id": "memory.purgeable.last-unlock-rearms-pressure", "name": "last unlock schedules discard again under unchanged LOW pressure"}
+  ],
+  "pools": [
+    {"id": "memory.pools.independent-watermarks", "name": "pool thresholds, independent transitions and atomic overrides"},
+    {"id": "memory.pools.high-preferred", "name": "high supplies data when low is Critical"},
+    {"id": "memory.pools.single-pool-fallback", "name": "low-only fallback works at Low, denies at Critical and recovers"},
+    {"id": "memory.pools.global-admission", "name": "anonymous reservation admission follows the global watermark"}
+  ],
+  "anonymous": [
+    {
+      "id": "memory.anonymous.strict-feature-discovery",
+      "name": "strict feature discovery",
+      "conditions": [
+        "strict feature discovery",
+        "zero, overflow and reserved map arguments",
+        "rounded aligned independent regions",
+        "zero-filled pages and independent writes",
+        "malformed and interior unmap leave data intact",
+        "released address and double-unmap rejected",
+        "first-fit reuse starts zeroed",
+        "128-region quota, slot reuse and independence across bitmap words",
+        "exit releases outstanding regions"
+      ]
+    },
+    {
+      "id": "memory.anonymous.exact-byte-quota-and-one-byte-excess",
+      "name": "exact high-window capacity and one-byte excess",
+      "conditions": [
+        "exact high-window capacity and one-byte excess",
+        "unaligned and external unmap rejected",
+        "four resident pages including the last user byte",
+        "full unmap returns space and first-fit reuses it"
+      ]
+    },
+    {
+      "id": "memory.anonymous.strict-granted-cross-page-file-i-o",
+      "name": "strict granted cross-page file I/O",
+      "conditions": [
+        "strict granted cross-page file I/O",
+        "anonymous pipe I/O and teardown"
+      ]
+    },
+    {
+      "id": "memory.anonymous.released-address-faults-and-exit-reclaims-the-remaining-region",
+      "name": "released address faults and exit reclaims the remaining region",
+      "conditions": [
+        "released address faults and exit reclaims the remaining region"
+      ]
+    },
+    {
+      "id": "memory.anonymous.physical-oom-leaves-output-intact",
+      "name": "injected anonymous allocation failure leaves output intact",
+      "conditions": [
+        "injected anonymous allocation failure leaves output intact",
+        "injected anonymous allocation failure preserves pending pipe bytes"
+      ]
+    },
+    {
+      "id": "memory.anonymous.injected-first-touch-oom-is-contained",
+      "name": "first-touch anonymous allocation failure faults only the target process",
+      "conditions": [
+        "first-touch anonymous allocation failure faults only the target process"
+      ]
+    },
+    {
+      "id": "memory.anonymous.writable-probe-copy-is-not-injected",
+      "name": "a writable copy with the same argument cannot enable memory injection",
+      "conditions": [
+        "a writable copy with the same argument cannot enable memory injection"
+      ]
+    }
+  ]
+}

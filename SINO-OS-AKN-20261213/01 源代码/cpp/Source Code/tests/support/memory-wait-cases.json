@@ -1,0 +1,14 @@
+[
+  {"id":"memory.wait.initial-buffer-oom","name":"pipe"},
+  {"id":"memory.wait.low-page-table-buffer-oom","name":"table"},
+  {"id":"memory.wait.notification-ticket-handoff","name":"retry"},
+  {"id":"memory.wait.original-deadline","name":"timeout"},
+  {"id":"memory.wait.closed-handle-with-live-duplicate","name":"close"},
+  {"id":"memory.wait.peer-close-without-output-page","name":"peer-close"},
+  {"id":"memory.wait.process-exit-releases-reservations","name":"cancel"},
+  {"id":"memory.wait.unmapped-buffer-releases-reservations","name":"unmap"},
+  {"id":"memory.wait.typed-completion-after-oom","name":"completion"},
+  {"id":"memory.wait.join-single-consumer-after-oom","name":"join"},
+  {"id":"memory.wait.join-timeout-releases-consumer","name":"join-timeout"},
+  {"id":"memory.wait.terminal-request-after-oom","name":"terminal-parent"}
+]

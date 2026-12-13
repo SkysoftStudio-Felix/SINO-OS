@@ -1,0 +1,10 @@
+[
+  {
+    "id": "memory.range.live-atomicity",
+    "name": "live"
+  },
+  {
+    "id": "memory.range.rollback-and-exit-adoption",
+    "name": "rollback-exit"
+  }
+]

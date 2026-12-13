@@ -1,0 +1,501 @@
+[
+  {
+    "key": "VFS_ERROR_UNKNOWN_ERROR",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "Unknown error",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_PATH_TOO_LONG",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "Path too long",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_NAME_TOO_LONG_31_UTF_8_BYTES_MAXIMUM",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "Name too long (31 UTF-8 bytes maximum).",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_NOT_A_FOLDER",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "Not a folder.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_FILE_OR_FOLDER_NOT_FOUND",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "File or folder not found.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_THE_ROOT_FOLDER_CANNOT_BE_CHANGED",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "The root folder cannot be changed.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_READ_ONLY_LOCATION_CHOOSE_HOME_OR_DESKTOP",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "Read-only location. Choose Home or Desktop.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_NODE_LIMIT",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "The file table is full (128 entries).",
+    "parameters": [
+      "count"
+    ]
+  },
+  {
+    "key": "VFS_ERROR_AN_ITEM_WITH_THAT_NAME_ALREADY_EXISTS",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "An item with that name already exists.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_FILE_NOT_FOUND",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "File not found.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_THIS_ITEM_IS_A_FOLDER",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "This item is a folder.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_FILE_IS_TOO_LARGE",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "File is too large.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_FAT12_READ_FAILED",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "FAT12 read failed",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_A_FILE_CAN_CONTAIN_AT_MOST_64_KB",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "A file can contain at most 64 KB.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_NOT_ENOUGH_MEMORY",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "Not enough memory.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_THIS_ITEM_IS_PROTECTED_OR_READ_ONLY",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "This item is protected or read-only.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_IS_A_DIRECTORY_USE_RMDIR",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "is a directory; use rmdir",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_THE_CURRENT_FOLDER_CANNOT_BE_REMOVED",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "The current folder cannot be removed.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_THIS_FOLDER_IS_NOT_EMPTY_MOVE_ITS_FILES_FIRST",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "This folder is not empty. Move its files first.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_A_FOLDER_CANNOT_BE_MOVED_INTO_ITSELF_OR_ITS_DESCENDANTS",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "A folder cannot be moved into itself or its descendants.",
+    "parameters": []
+  },
+  {
+    "key": "VFS_ERROR_THE_DESTINATION_ALREADY_CONTAINS_THAT_NAME",
+    "module": "VFS",
+    "type": "ERROR",
+    "meaning": "The destination already contains that name.",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_NO_DATA_DISK_ATTACHED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "No data disk attached",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_VOLUME_IS_FULL",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data volume is full",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_DISK_WRITE_FAILED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data disk write failed",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_DISK_PAYLOAD_FAILED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data disk payload failed",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_DISK_COMMIT_FAILED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data disk commit failed",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_UNRECOGNIZED_DATA_DISK_WRITES_DISABLED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Unrecognized data disk; writes disabled",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_SNAPSHOT_RESTORE_FAILED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data snapshot restore failed",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_NO_VALID_DATA_SNAPSHOT_WRITES_DISABLED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "No valid data snapshot; writes disabled",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_VOLUME_HEADER_READ_FAILED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data volume header read failed",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_VOLUME_HEADER_WRITE_FAILED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data volume header write failed",
+    "parameters": []
+  },
+  {
+    "key": "STORAGE_ERROR_DATA_VOLUME_HEADER_FLUSH_FAILED",
+    "module": "STORAGE",
+    "type": "ERROR",
+    "meaning": "Data volume header flush failed",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_STATUS_CHOOSE_YOUR_SETTINGS_THEN_SELECT_APPLY",
+    "module": "SETTINGS",
+    "type": "STATUS",
+    "meaning": "Choose your settings, then select Apply.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_ERROR_SETTINGS_COULD_NOT_BE_SAVED_CHECK_THE_DATA_DISK",
+    "module": "SETTINGS",
+    "type": "ERROR",
+    "meaning": "Settings could not be saved. Check the data disk.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_STATUS_APPLIED_FOR_THIS_SESSION_NO_PERSISTENT_DISK",
+    "module": "SETTINGS",
+    "type": "STATUS",
+    "meaning": "Applied for this session; no persistent disk.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_STATUS_SETTINGS_SAVED_AND_WILL_SURVIVE_A_RESTART",
+    "module": "SETTINGS",
+    "type": "STATUS",
+    "meaning": "Settings saved and will survive a restart.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_STATUS_PREVIOUS_DISPLAY_SETTINGS_RESTORED",
+    "module": "SETTINGS",
+    "type": "STATUS",
+    "meaning": "Previous display settings restored.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_ERROR_THIS_RESOLUTION_AND_SCALE_COMBINATION_IS_UNAVAILABLE",
+    "module": "SETTINGS",
+    "type": "ERROR",
+    "meaning": "This resolution and scale combination is unavailable.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_STATUS_SELECT_APPLY_TO_RESTORE_THE_DEFAULT_SETTINGS",
+    "module": "SETTINGS",
+    "type": "STATUS",
+    "meaning": "Select Apply to restore the default settings.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SETTINGS",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Settings",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SYSTEM",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "System",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_DISPLAY",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Display",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_LANGUAGE",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Language",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_ABOUT",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "About",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SINO_OPERATING_SYSTEM",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "SINO operating system",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_VERSION_0_10_SINO32",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Version 0.10  /  SINO32",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_32_BIT_X86_CUSTOM_KERNEL_DRIVERS_AND_DESKTOP",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "32-bit x86; custom kernel, drivers and desktop.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_BOOT_SOURCE_INSTALLED_HARD_DISK",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Boot source: installed hard disk",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_BOOT_SOURCE_ISO_LIVE_SESSION",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Boot source: ISO / live session",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_HOME_FILES_PERSISTENT_DATA_VOLUME",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Home files: persistent data volume",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_HOME_FILES_TEMPORARY_MEMORY_ONLY",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Home files: temporary memory only",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_FREE_MEMORY_KB",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Free memory (KB)",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_DISPLAY_SETTINGS",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Display settings",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_LANGUAGE_SETTINGS",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Language settings",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SCREEN_RESOLUTION",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Screen resolution",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SCALE",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Scale",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_CONTRAST",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Contrast",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SCALE_CHANGES_TEXT_CONTROLS_AND_DESKTOP_SPACE",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Scale changes text, controls and desktop space.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_DISPLAY_LANGUAGE",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Display language",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_CHINESE_SIMPLIFIED",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Chinese (Simplified)",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_YOUR_FILENAMES_AND_DOCUMENT_CONTENTS_REMAIN_UNCHANGED",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Your filenames and document contents remain unchanged.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_KERNEL_DESKTOP_CUSTOM_C_ASSEMBLY",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Kernel, desktop, installer: custom C / assembly.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_BIOS_MBR_BOOT_NATIVE_SINO_DATA_FILESYSTEM",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "BIOS / MBR boot; native SINO data filesystem.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_USER_APPS_RUN_IN_USER_MODE_LEGACY_APPS_REMAIN_IN_KERNEL",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "User-space apps run in Ring 3; legacy built-in apps remain in the kernel.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SOURCE_AND_COMPONENT_LICENSES_ARE_INCLUDED",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Source and component licenses are included.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_KEEP_THESE_DISPLAY_SETTINGS_THEY_REVERT_AUTOMATICALLY",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Keep these display settings? They revert automatically.",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_SECONDS",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "seconds",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_REVERT",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Revert",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_KEEP_CHANGES",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Keep changes",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_DEFAULTS",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Defaults",
+    "parameters": []
+  },
+  {
+    "key": "SETTINGS_LABEL_APPLY",
+    "module": "SETTINGS",
+    "type": "LABEL",
+    "meaning": "Apply",
+    "parameters": []
+  }
+]

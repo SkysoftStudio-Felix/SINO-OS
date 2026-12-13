@@ -1,5 +1,40 @@
 # SINO OS
 
+**December 13, 2026 · AKN-based edition** · [中文说明与改动清单](README.zh-CN.md) · [Download both editions and source](https://github.com/SkysoftStudio-Felix/SINO-OS/raw/main/SINO-OS-AKN-20261213.zip)
+
+SINO OS is an experimental 32-bit x86 operating system written in C and assembly. I continued development on AKN’s graphical branch, adding a native text browser, LAN applications and an x64 UEFI boot path.
+
+[GUI ISO](<SINO-OS-AKN-20261213/02 GUI 版/SINO.iso>) · [CLI ISO](<SINO-OS-AKN-20261213/03 命令行版/SINO.iso>) · [SHA-256](SINO-OS-AKN-20261213/SHA256SUMS.txt)
+
+| Edition | Source | Boot |
+| --- | --- | --- |
+| Desktop · active development | [Modified old_gui](<SINO-OS-AKN-20261213/01 源代码/old_gui>) | BIOS or x64 UEFI |
+| CLI · unchanged reference | [cpp](<SINO-OS-AKN-20261213/01 源代码/cpp>) at [AKN 3d3c747](https://github.com/akingno/SINO-OS_Fork_by_AKN/tree/3d3c74779627962b6d7c226a92d907dddd1261cb) | BIOS |
+
+## What I changed on top of AKN
+
+The baseline is [AKN’s old_gui at 403105b](https://github.com/akingno/SINO-OS_Fork_by_AKN/tree/403105bc7324007ed8de7759e9e07ab1d00db55c). The desktop and user-mode isolation were already present there.
+
+- **Networking and browsing** — Added E1000, DHCP, static configuration, DNS and diagnostics. The text browser accepts bare hostnames, HTTP and BearSSL-backed HTTPS. It has a limited trust store and does not render scripts, CSS or images.
+- **LAN tools** — Added chat and recipient-approved file transfers with retries and CRC32 checks, up to 1 MiB per file. Use trusted networks only. Neither protocol authenticates peers or encrypts traffic.
+- **Desktop and scheduling** — Added AC97 playback and a task manager for inspecting and terminating user processes. Revised process metadata allocation and ready-thread scheduling.
+- **Graphics** — Built a small MiniGL software renderer with textures and directional lighting, a rotating cube demo and a dodge game.
+- **Devices and files** — Added USB input, USB 2.0 storage and hotplug handling. Dedicated FAT32 image copies support 8.3 file operations. AHCI and NVMe drives support read-only access with GPT discovery.
+- **Boot** — Added an x64 UEFI loader for the existing 32-bit kernel, resolved reserved-memory and framebuffer conflicts, and disabled automatic ATA persistence under UEFI.
+
+[Detailed changes in Chinese](SINO-OS-AKN-20261213/我的改动清单.md) · [File comparison](SINO-OS-AKN-20261213/文件改动明细.tsv)
+
+## Try it on Windows
+
+Install [QEMU](https://www.qemu.org/download/#windows), extract the ZIP into a writable folder and run **启动.cmd** in either runtime directory. Press **F1** on the desktop and open Applications → SINO Browser, or type **help** in the CLI. Each launcher creates a separate virtual data disk.
+
+Both editions reached their startup markers in QEMU. The desktop also booted with x64 OVMF. Physical hardware remains untested. The ISOs boot directly and contain no hard-disk installer.
+
+
+---
+
+**Original edition · The following screenshots and instructions cover the original project at the repository root.**
+
 **SINO OS 0.10 / SysBASIC 0.3.0 — development preview**
 
 **A small x86 desktop OS where you can design, run and install BASIC applications.**

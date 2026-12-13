@@ -1,0 +1,1 @@
+BearSSL client subset from https://www.bearssl.org/git/BearSSL commit 7bea48e5e850ab4cafbe68d3765cdaba13a86d6f. Upstream MIT license in LICENSE.txt. No upstream binaries. Only the client, certificate validation and selected cryptographic primitives are built. See tools/build-tls.js for platform configuration.

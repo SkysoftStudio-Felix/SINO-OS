@@ -1,0 +1,14 @@
+SINO 0.10 / Source information
+
+AKN fork: https://github.com/akingno/SINO-OS_Fork_by_AKN
+Upstream: https://github.com/SkysoftStudio-Felix/SINO-OS
+Fork base: bf0cad19002adf8f8f6d8be3efce1c044b05e252
+
+Copyright (c) 2026 SINO contributors.
+Copyright (c) 2026 akingno (AKN) for fork modifications.
+Full project MIT terms: /boot/license.txt.
+
+The source tree includes NASM 3.02 under BSD-2-Clause. GCC, GNU Binutils,
+Node.js and Python are host build tools. QEMU supplies the emulator and
+SeaBIOS/VGA firmware. See Source Code/SOURCES.md for component notices
+and technical references.

@@ -1,0 +1,23 @@
+/Compiled Runtime/
+/Build Output/
+/SINO.iso
+/Source Code/build32/
+/Source Code/sino.img
+/Source Code/sino32-test.img
+*.log
+
+# Personal learning notes and local reference material (keep on disk).
+/akn_learning/
+
+# HTML tutorials for learning kernel internals (not development sources).
+/Source Code/tutorials/
+
+# Downloaded/extracted upstream distributions; not development sources.
+/SINO-*-SysBASIC-*-Chinese/
+/SINO-*-SysBASIC-*-English/
+/SINO-*.zip
+/SINO-*.7z
+
+/.idea/
+
+/Documentation/Stage2-Testing.md
